@@ -5,5 +5,5 @@
 
 
 <p align="center">
-  <img src="https://views.igorkowalczyk.dev/api/badge/Directors?label=Directors&labelColor=00000&color=fffff" alt="Directors" />
+  <img src="https://views.igorkowalczyk.dev/api/badge/Directors?label=Directors&labelColor=000000&color=FFFFFF" alt="Profile views" />
 </p>
